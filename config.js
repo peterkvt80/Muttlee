@@ -119,8 +119,9 @@ const CONFIG = {
         [741, 759],
         [769, 799],
       ],
-      repoType: 'svn',
-      updateUrl: 'http://teastop.plus.com/svn/teletext/',
+      repoType: 'git',
+      //updateUrl: 'http://teastop.plus.com/svn/teletext/',
+      updateUrl: 'https://github.com/teletexx/service-teefax.git',
       updateInterval: 60,
     },
 
